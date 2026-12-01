@@ -1,4 +1,4 @@
-# CoreX.
+# CoreX
 
 **A powerful Windows system monitor & optimization toolkit built by Noveriks.**
 
